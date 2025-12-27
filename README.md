@@ -1,5 +1,7 @@
 # Compressed Blocks
 
+https://github.com/user-attachments/assets/aced9313-5a32-401c-ac76-685892908f67
+
 Fabric mod adds crafting table recipes for compressed versions of:
 
 * dirt

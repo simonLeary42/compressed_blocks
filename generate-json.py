@@ -16,6 +16,7 @@ for item in [
     "netherrack",
     "soul_sand",
 ]:
+    # write recipe (compress)
     with open(
         f"src\\main\\resources\\data\\compressed_blocks\\recipe\\compressed_{item}.json",
         "w",
@@ -34,6 +35,7 @@ for item in [
             f,
             indent=4,
         )
+    # write recipe (decompress)
     with open(
         f"src\\main\\resources\\data\\compressed_blocks\\recipe\\compressed_{item}_unpack.json",
         "w",
@@ -47,6 +49,7 @@ for item in [
             f,
             indent=4,
         )
+    # write model
     with open(
         f"src\\main\\resources\\assets\\compressed_blocks\\models\\item\\compressed_{item}.json",
         "w",
@@ -59,6 +62,7 @@ for item in [
             f,
             indent=4,
         )
+    # write client item
     with open(
         f"src\\main\\resources\\assets\\compressed_blocks\\items\\compressed_{item}.json",
         "w",
@@ -73,9 +77,11 @@ for item in [
             f,
             indent=4,
         )
+    # add entry to lang dict
     readable_name = " ".join(x.capitalize() for x in item.split("_"))
     lang[f"item.compressed_blocks.compressed_{item}"] = f"Compressed {readable_name}"
 
+# write lang dict
 with open(
     "src\\main\\resources\\assets\\compressed_blocks\\lang\\en_us.json", "w"
 ) as f:

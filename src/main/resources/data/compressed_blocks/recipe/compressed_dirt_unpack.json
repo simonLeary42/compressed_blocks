@@ -1,22 +1,10 @@
 {
-    "format_version": "1.12",
-    "minecraft:recipe_shapeless": {
-        "description": {
-            "identifier": "crafting:recipe"
-        },
-        "tags": [
-            "crafting_table"
-        ],
-        "ingredients": [
-            {
-                "item": "minecraft:coarse_dirt",
-                "data": 1
-            }
-        ],
-        "result": {
-            "item": "minecraft:dirt",
-            "data": 1,
-            "count": 9
-        }
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        "compressed_blocks:compressed_dirt"
+    ],
+    "result": {
+        "id": "minecraft:dirt",
+        "count": 9
     }
 }

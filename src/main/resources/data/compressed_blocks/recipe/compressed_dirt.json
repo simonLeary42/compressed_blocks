@@ -1,26 +1,15 @@
 {
-    "format_version": "1.12",
-    "minecraft:recipe_shaped": {
-        "description": {
-            "identifier": "crafting:recipe"
-        },
-        "tags": [
-            "crafting_table"
-        ],
-        "pattern": [
-            "###",
-            "###",
-            "###"
-        ],
-        "key": {
-            "#": {
-                "item": "minecraft:dirt"
-            }
-        },
-        "result": {
-            "item": "minecraft:coarse_dirt",
-            "data": 1,
-            "count": 1
-        }
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "###",
+        "###",
+        "###"
+    ],
+    "key": {
+        "#": "minecraft:dirt"
+    },
+    "result": {
+        "id": "compressed_blocks:compressed_dirt",
+        "count": 1
     }
 }

@@ -1,0 +1,15 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "###",
+        "###",
+        "###"
+    ],
+    "key": {
+        "#": "minecraft:sand"
+    },
+    "result": {
+        "id": "compressed_blocks:compressed_sand",
+        "count": 1
+    }
+}

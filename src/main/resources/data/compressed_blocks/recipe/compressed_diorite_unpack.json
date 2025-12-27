@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        "compressed_blocks:compressed_diorite"
+    ],
+    "result": {
+        "id": "minecraft:diorite",
+        "count": 9
+    }
+}

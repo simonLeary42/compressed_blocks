@@ -9,7 +9,7 @@
         ],
         "ingredients": [
             {
-                "item": "compressed_blocks:compressed_dirt",
+                "item": "minecraft:coarse_dirt",
                 "data": 1
             }
         ],

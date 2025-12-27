@@ -30,7 +30,7 @@ public class CompressedBlocks implements ModInitializer {
     return item;
   }
 
-  public static final Item SUSPICIOUS_SUBSTANCE = register(
+  public static final Item COMPRESSED_DIRT = register(
     "compressed_dirt",
     Item::new,
     new Item.Properties()

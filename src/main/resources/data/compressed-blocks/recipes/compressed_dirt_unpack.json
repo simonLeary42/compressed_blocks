@@ -2,7 +2,7 @@
     "type": "minecraft:crafting_shapeless",
     "ingredients": [
         {
-            "item": "compressed-blocks:compressed_dirt"
+            "item": "compressed_blocks:compressed_dirt"
         }
     ],
     "result": {

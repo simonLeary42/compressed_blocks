@@ -6,7 +6,7 @@
             "entries": [
                 {
                     "type": "minecraft:item",
-                    "name": "compressed-blocks:compressed_dirt"
+                    "name": "compressed_blocks:compressed_dirt"
                 }
             ],
             "conditions": [

@@ -15,8 +15,8 @@ import net.minecraft.util.Identifier;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
-public class CompressedBlocksMod implements ModInitializer {
-	public static final String MOD_ID = "compressed-blocks";
+public class CompressedBlocks implements ModInitializer {
+	public static final String MOD_ID = "compressed_blocks";
 	public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
 	public static final Identifier COMPRESSED_DIRT_ID = new Identifier(MOD_ID, "compressed_dirt");

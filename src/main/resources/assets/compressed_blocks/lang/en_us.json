@@ -1,3 +1,14 @@
 {
-    "item.compressed_blocks.compressed_dirt": "Compressed Dirt"
+    "item.compressed_blocks.compressed_dirt": "Compressed Dirt",
+    "item.compressed_blocks.compressed_sand": "Compressed Sand",
+    "item.compressed_blocks.compressed_stone": "Compressed Stone",
+    "item.compressed_blocks.compressed_cobblestone": "Compressed Cobblestone",
+    "item.compressed_blocks.compressed_gravel": "Compressed Gravel",
+    "item.compressed_blocks.compressed_andesite": "Compressed Andesite",
+    "item.compressed_blocks.compressed_diorite": "Compressed Diorite",
+    "item.compressed_blocks.compressed_granite": "Compressed Granite",
+    "item.compressed_blocks.compressed_deepslate": "Compressed Deepslate",
+    "item.compressed_blocks.compressed_cobbled_deepslate": "Compressed Cobbled Deepslate",
+    "item.compressed_blocks.compressed_netherrack": "Compressed Netherrack",
+    "item.compressed_blocks.compressed_soul_sand": "Compressed Soul Sand"
 }

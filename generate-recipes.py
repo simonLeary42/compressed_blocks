@@ -1,5 +1,7 @@
 import json
 
+lang = {}
+
 for item in [
     "dirt",
     "sand",
@@ -45,3 +47,10 @@ for item in [
             f,
             indent=4,
         )
+    readable_name = " ".join(x.capitalize() for x in item.split("_"))
+    lang[f"item.compressed_blocks.compressed_{item}"] = f"Compressed {readable_name}"
+
+with open(
+    "src\\main\\resources\\assets\\compressed_blocks\\lang\\en_us.json", "w"
+) as f:
+    json.dump(lang, f, indent=4)

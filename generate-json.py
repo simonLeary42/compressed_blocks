@@ -47,6 +47,18 @@ for item in [
             f,
             indent=4,
         )
+    with open(
+        f"src\\main\\resources\\assets\\compressed_blocks\\models\\item\\compressed_{item}.json",
+        "w",
+    ) as f:
+        json.dump(
+            {
+                "parent": "minecraft:item/generated",
+                "textures": {"layer0": f"compressed_blocks:item/compressed_{item}"},
+            },
+            f,
+            indent=4,
+        )
     readable_name = " ".join(x.capitalize() for x in item.split("_"))
     lang[f"item.compressed_blocks.compressed_{item}"] = f"Compressed {readable_name}"
 

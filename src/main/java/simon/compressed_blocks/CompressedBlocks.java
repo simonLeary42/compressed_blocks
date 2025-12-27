@@ -23,7 +23,7 @@ public class CompressedBlocks implements ModInitializer {
   ) {
     ResourceKey<Item> itemKey = ResourceKey.create(
       Registries.ITEM,
-      Identifier.fromNamespaceAndPath(CompressedBlocks.MOD_ID, name)
+      Identifier.fromNamespaceAndPath(MOD_ID, name)
     );
     GenericItem item = itemFactory.apply(settings.setId(itemKey));
     Registry.register(BuiltInRegistries.ITEM, itemKey, item);
@@ -40,7 +40,7 @@ public class CompressedBlocks implements ModInitializer {
 
   @Override
   public void onInitialize() {
-    CompressedBlocks.initialize();
+    initialize();
     LOGGER.info("Loaded compressed dirt block.");
   }
 }

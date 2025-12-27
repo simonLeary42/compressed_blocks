@@ -1,0 +1,6 @@
+{
+    "model": {
+        "type": "minecraft:model",
+        "model": "compressed_blocks:item/compressed_netherrack"
+    }
+}

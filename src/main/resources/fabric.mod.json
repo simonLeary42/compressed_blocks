@@ -17,18 +17,9 @@
 	"entrypoints": {
 		"main": [
 			"simon.compressed_blocks.CompressedBlocks"
-		],
-		"client": [
-			"simon.compressed_blocks.CompressedBlocksClient"
 		]
 	},
-	"mixins": [
-		"compressed_blocks.mixins.json",
-		{
-			"config": "compressed_blocks.client.mixins.json",
-			"environment": "client"
-		}
-	],
+	"mixins": [],
 	"depends": {
 		"fabricloader": ">=0.18.4",
 		"minecraft": "~1.21.11",

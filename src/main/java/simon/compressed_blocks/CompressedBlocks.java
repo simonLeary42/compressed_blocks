@@ -30,17 +30,34 @@ public class CompressedBlocks implements ModInitializer {
     return item;
   }
 
-  public static final Item COMPRESSED_DIRT = register(
-    "compressed_dirt",
-    Item::new,
-    new Item.Properties()
-  );
+  private static String[] ITEMS = {
+    "dirt",
+    "sand",
+    "stone",
+    "cobblestone",
+    "gravel",
+    "andesite",
+    "diorite",
+    "granite",
+    "deepslate",
+    "cobbled_deepslate",
+    "netherrack",
+    "soul_sand",
+  };
 
-  public static void initialize() {}
+  public static void initialize() {
+    for (String item : ITEMS) {
+      register(
+        String.format("compressed_%s", item),
+        Item::new,
+        new Item.Properties()
+      );
+    }
+  }
 
   @Override
   public void onInitialize() {
     initialize();
-    LOGGER.info("Loaded compressed dirt block.");
+    LOGGER.info("registered compressed block items.");
   }
 }

@@ -3,13 +3,13 @@
 	"id": "compressed_blocks",
 	"version": "${version}",
 	"name": "Compressed Blocks",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "yet another compressed blocks mod",
 	"authors": [
-		"Me!"
+		"Simon Leary"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://github.com/simonLeary42/compressed_blocks",
+		"sources": "https://github.com/simonLeary42/compressed_blocks"
 	},
 	"license": "CC0-1.0",
 	"icon": "assets/compressed_blocks/icon.png",

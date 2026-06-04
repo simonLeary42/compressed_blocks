@@ -2,7 +2,7 @@ package simon.compressed_blocks;
 
 import java.util.function.Function;
 import net.fabricmc.api.ModInitializer;
-import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
+import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -55,9 +55,9 @@ public class CompressedBlocks implements ModInitializer {
         new Item.Properties()
       );
       // add to creative inventory
-      ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.SPAWN_EGGS).register(
-        itemGroup -> itemGroup.accept(item)
-      );
+      CreativeModeTabEvents.modifyOutputEvent(
+        CreativeModeTabs.SPAWN_EGGS
+      ).register(itemGroup -> itemGroup.accept(item));
     }
   }
 
